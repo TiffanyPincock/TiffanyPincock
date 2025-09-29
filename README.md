@@ -1,5 +1,5 @@
 
-# Tiffay Pincock
+# Tiffany Pincock
 
 Hello, GitHub! 👋
 
