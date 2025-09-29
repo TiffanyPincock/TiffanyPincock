@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**TiffanyPincock/TiffanyPincock** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Tiffay Pincock
 
-Here are some ideas to get you started:
+Hello, GitHub! 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm Tiffany Pincock,a student at Brigham Young University-Idaho interested in promoting health literacy to empower individuals with knowledge for informed health decisions.
+
+Welcome to my GitHub profile!
+
+## About Me
+
+- I'm currently taking courses in Professional Readiness, Family and Community Relations, and Environmental Health.
+- My goals are to graduate with my bachelors in applied health and begin a career in health education. 
+- Ask me about why I chose this career path!
+
+## Technologies and Tools
+
+- Proficient in: Microsoft Office products
+- Skills: Apply health education/promotion principles, organize data using Microsoft Office products, plan health programs, communicate health information, differentiate diseases of the human body.
+
+## Let's Connect!
+
+- Here is my [LinkedIn](www.linkedin.com/in/tiffany-pincock-11a063274) profile
